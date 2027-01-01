@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "vdwall-lvp615",
+	"name": "vdwall-lvp615",
+	"shortname": "LVP615",
+	"description": "Controls a VDWall LVP615 LED video processor",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-vdwall-lvp615.git",
+	"bugs": "https://github.com/bitfocus/companion-module-vdwall-lvp615/issues",
+	"maintainers": [
+		{
+			"name": "Skyler Ehly",
+			"email": "skyler@skylerjehly.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "VDWall",
+	"products": ["LVP615"],
+	"keywords": ["LED", "Video processor", "Switcher"]
+}
